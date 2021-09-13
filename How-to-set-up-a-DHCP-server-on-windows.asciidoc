@@ -30,3 +30,4 @@ B. Setting up a new IP Scope
     11. Skip the WINS servers and select "next"
     12. Click yes to activate scope now and select next
     13. Scope is now set up.
+14. authorize server in the same system.
