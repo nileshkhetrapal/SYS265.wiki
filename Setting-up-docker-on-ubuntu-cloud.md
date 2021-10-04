@@ -8,3 +8,19 @@ Netplan is a utility that is annoying but gets the job done fairly fast.
 5. To add another named sudo user
 ![image](https://user-images.githubusercontent.com/71113185/135933481-653a9eaa-f24b-4a12-83b7-1fa240128c89.png)
 
+
+6. Add docker compose to mess
+![image](https://user-images.githubusercontent.com/71113185/135936095-753d29e3-5cd5-4a26-9657-a12ec4c4de82.png)
+
+7. Testing
+![image](https://user-images.githubusercontent.com/71113185/135936628-400f11af-adcb-4136-af29-3ec8fe2de8ea.png)
+
+8.
+![image](https://user-images.githubusercontent.com/71113185/135936894-f55bc162-12ee-410a-b484-2fb59b223a08.png)
+
+9.
+Allow the weird port
+![image](https://user-images.githubusercontent.com/71113185/135937571-36fd56dd-1161-46f5-ba2a-e349fe58ecf9.png)
+
+10.![image](https://user-images.githubusercontent.com/71113185/135937571-36fd56dd-1161-46f5-ba2a-e349fe58ecf9.png)
+
