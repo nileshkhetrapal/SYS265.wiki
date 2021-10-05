@@ -70,3 +70,4 @@ services:
 volumes:
   db_data: {}
   wordpress_data: {}
+12. https://docs.docker.com/samples/wordpress/
