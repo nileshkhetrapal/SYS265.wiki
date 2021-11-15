@@ -31,3 +31,16 @@ Create another user through the UI. (Microsoft account, everything else can be d
 ### To make the data shareable:
 Go to sharing in the UI and select windows share (SMB).
 The reason why we are choosing SMB here is because we have a windows workstation connected to the virtual network as well.
+![image](https://user-images.githubusercontent.com/71113185/141853190-0af43916-8924-4643-aadb-a24f1da8a950.png)
+Select the dataset you want to share. Leave all options default. It will show a prompt to ask if you want to have this service up and running every boot. It may also ask you to create an Access Control List for the share, in which case select the open preset and save.
+## Setting up Windows to access data on the drive
+![image](https://user-images.githubusercontent.com/71113185/141853531-aea5f904-1419-4534-9399-b6a3cf7f4c4a.png)
+Go to networks in your folder application and type the IP of the NAS machine. It will ask for credentials. Use the credentials that you created when you created a new account. 
+![image](https://user-images.githubusercontent.com/71113185/141853764-74bd40e1-44a0-4180-8596-0734733597f5.png)
+You should now be able to go through different files on the server and upload to it as well.
+
+## Setting up Kali to access the share
+go into the terminal and type:
+`mount -t cifs //<samba_name>/<share> <mount point> -o ip=<machine ip to connect to>`
+This will mount to the mountpoint described here. I recommend creating a new directory to serve as a mountpoint.
+Once the drive is mounted, you can then access it normally. It is also updated in real time.
